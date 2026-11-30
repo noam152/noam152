@@ -27,9 +27,15 @@ A task management web application built with Python, Streamlit, and SQLite.
 - Automated testing
 - GitHub Actions CI
 
-### [Latent Space Explorer](https://github.com/noam152/LatentSpaceExplorer)
+### [LatentSpaceExplorer](https://github.com/noam152/LatentSpaceExplorer)
 
-An academic software project developed in Java.
+An interactive Java desktop application for exploring 5,000 pretrained GloVe word embeddings.
+
+- Interactive 2D and 3D PCA visualization
+- Nearest-neighbor search and semantic vector operations
+- Strategy and Command design patterns
+- Performance optimization and query caching
+- 47 automated checks with cross-platform GitHub Actions CI
 
 ## Contact
 

@@ -1,10 +1,6 @@
-# Noam Braun
+# About Me
 
-Third-year B.Sc. Computer Science student | Expected graduation: 2027
-
-## About Me
-
-Computer Science student with a GPA of 87, interested in software engineering, machine learning, and building reliable, well-tested applications.
+Computer Science student interested in software engineering, machine learning, and building reliable, well-tested applications.
 
 Currently seeking a student software development position.
 
@@ -39,4 +35,4 @@ An interactive Java desktop application for exploring 5,000 pretrained GloVe wor
 
 ## Contact
 
-Open to student software development opportunities in Israel.
+Open to student software development opportunities.
